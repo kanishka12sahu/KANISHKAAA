@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit a Review - FlavorFinder</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Raleway:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">FlavorFinder</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">All Recipes</a></li>
+                <li><a href="submit.html">Submit Review</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container form-page-container">
+        <div class="form-card">
+            <h2>⭐ Submit Your Review</h2>
+            <p class="form-description">Share your feedback and rating for a recipe you've tried.</p>
+
+            <form id="submit-review-form">
+                
+                <section class="form-section">
+                    <h3>1. Select Recipe *</h3>
+                    <div class="form-group">
+                        <label for="recipe-select">Choose a Recipe</label>
+                        <select id="recipe-select" name="recipeId" required>
+                            <option value="" disabled selected>Loading recipes...</option>
+                        </select>
+                    </div>
+                </section>
+                
+                <section class="form-section">
+                    <h3>2. Your Rating *</h3>
+                    <div class="form-group">
+                        <label for="rating-box">Click a Star</label>
+                        <div class="rating-box" id="rating-box">
+                            <input type="radio" id="star5" name="rating" value="5" required/><label for="star5" title="5 stars"><i class="fas fa-star"></i></label>
+                            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars"><i class="fas fa-star"></i></label>
+                            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars"><i class="fas fa-star"></i></label>
+                            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars"><i class="fas fa-star"></i></label>
+                            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star"><i class="fas fa-star"></i></label>
+                        </div>
+                        <p class="guidance" id="rating-text">Required.</p>
+                    </div>
+                </section>
+
+                <section class="form-section">
+                    <h3>3. Review Comment</h3>
+                    <div class="form-group">
+                        <label for="comment">Your Feedback (Optional)</label>
+                        <textarea id="comment" name="comment" rows="5" placeholder="Tell us what you loved, or how you adapted the recipe."></textarea>
+                    </div>
+                </section>
+                
+                <button type="submit" class="btn primary-btn submit-btn">Post Review</button>
+                <div id="status-message" style="margin-top: 15px; text-align: center; font-weight: bold;"></div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 FlavorFinder. All rights reserved.</p>
+    </footer>
+
+    <script src="./JS/submit.js"></script>
+</body>
+</html>
